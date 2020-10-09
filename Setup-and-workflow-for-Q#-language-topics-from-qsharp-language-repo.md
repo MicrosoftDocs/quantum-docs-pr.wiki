@@ -78,11 +78,11 @@ Included source files can't contain H1 headers. H1s will be part of the stub fil
 
 Included source files need to have a subset of metadata.
 
-author: (github ID)<br>
-ms.author: (MS alias w/o domain)<br>
-ms.date: mm/dd/yyy<br>
-ms.prod: "quantum"<br>
-ms.topic: "include" (this triggers different validation rules, probably avoiding the H1 warning mentioned previously.)
+**author**: (github ID)<br>
+**ms.author**: (MS alias w/o domain)<br>
+**ms.date**: mm/dd/yyy<br>
+**ms.prod**: "quantum"<br>
+**ms.topic**: "include" (this triggers different validation rules, probably avoiding the H1 warning mentioned previously.)
 
 The stub files will have a full set of metadata, duplicating the above (except ms.topic, which will be different). 
 
