@@ -1,5 +1,3 @@
-# Setup and workflow for Q# language topics from qsharp-language repo
-
 This page is to define the setup and workflow for syncing the Q# language files in the qsharp-language repo to the quantum-docs-pr repo for publishing as part of the QDK docset. 
 
 * [Quantum-docs-pr changes](#quantum-docs-pr-changes)
